@@ -1,0 +1,492 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>La Sobretaula — para Marta</title>
+<meta name="theme-color" content="#0B0B0B">
+<meta name="robots" content="noindex,nofollow">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800&display=swap">
+<style>
+:root{--crema:#F2FAFB;--papel:#fff;--tinta:#0B0B0B;--suave:#0B0B0B;--terra:#5EC6D4;--terra-claro:#0B0B0B;--oliva:#0B0B0B;--oliva-claro:#5EC6D4;--linea:#cfe9ee;--sans:Montserrat,Arial,sans-serif}
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+  body{background:var(--crema);color:var(--tinta);font-family:var(--sans);font-size:17px;line-height:1.6}
+  .wrap{max-width:560px;margin:0 auto;padding:0 24px}
+  section{min-height:92vh;padding:72px 0;display:flex;align-items:center;border-bottom:1px solid var(--linea)}
+  section:last-of-type{border-bottom:0}
+  .num{font-family:var(--sans);font-style:normal;color:var(--terra);font-size:15px;letter-spacing:.06em;margin-bottom:14px;display:block}
+  h1,h2{font-family:var(--sans);font-weight:700;line-height:1.15;letter-spacing:-.01em}
+  h1{font-size:52px}
+  h2{font-size:34px;margin-bottom:22px}
+  p{margin-bottom:16px}
+  p.lead{font-size:21px;line-height:1.5}
+  .suave{color:var(--suave)}
+  em{font-style:normal}
+  strong{font-weight:650}
+  .cita{font-family:var(--sans);font-size:26px;line-height:1.35;font-style:normal;border-left:3px solid var(--terra);padding:4px 0 4px 18px;margin:26px 0}
+  .tarjeta{background:var(--papel);border:1.5px solid var(--terra);border-radius:5px;padding:22px 22px 8px;margin:14px 0}
+  .tarjeta h3{font-family:var(--sans);font-weight:700;font-size:22px;margin-bottom:8px}
+  .chip{display:inline-block;font-size:13px;font-weight:600;letter-spacing:.05em;text-transform:uppercase;padding:4px 10px;border-radius:5px;margin-bottom:10px}
+  .chip.t{background:var(--terra-claro);color:#E8D44D}
+  .chip.o{background:var(--oliva-claro);color:#0B0B0B}
+  ul.lista{list-style:none;margin:6px 0 14px}
+  ul.lista li{padding:9px 0 9px 32px;position:relative;border-bottom:1px dashed var(--linea)}
+  ul.lista li:last-child{border-bottom:0}
+  ul.lista li::before{position:absolute;left:0;top:8px;font-weight:700;width:22px;height:22px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:13px}
+  ul.si li::before{content:"✓";background:var(--oliva-claro);color:var(--oliva)}
+  ul.no li::before{content:"✕";background:var(--terra-claro);color:var(--terra)}
+  /* portada */
+  .portada{text-align:left}
+  .portada .de{font-size:15px;letter-spacing:.12em;text-transform:uppercase;color:var(--suave);margin-bottom:30px}
+  .portada svg{width:100%;max-width:340px;height:auto;margin:34px 0 26px}
+  .portada .sub{font-family:var(--sans);font-size:25px;line-height:1.4;font-style:normal;color:var(--suave)}
+  .bajar{margin-top:40px;font-size:14px;color:var(--suave);letter-spacing:.08em;text-transform:uppercase;display:flex;align-items:center;gap:10px}
+  .bajar span{display:inline-block;animation:bota 2s infinite}
+  @keyframes bota{0%,100%{transform:translateY(0)}50%{transform:translateY(6px)}}
+  /* edad vs momento */
+  .versus{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:24px 0}
+  .versus div{border-radius:5px;padding:18px 14px;text-align:center}
+  .versus .viejo{background:#cfe9ee;color:var(--suave)}
+  .versus .nuevo{background:var(--tinta);color:var(--crema)}
+  .versus b{display:block;font-family:var(--sans);font-weight:700;font-size:22px;margin:6px 0 4px}
+  .versus small{font-size:14px;line-height:1.4;display:block}
+  /* escalera */
+  .escalera{margin:28px 0 10px;position:relative}
+  .peldano{display:flex;gap:16px;align-items:stretch;margin-bottom:14px}
+  .peldano .icono{flex:0 0 64px;height:64px;border-radius:5px;display:flex;align-items:center;justify-content:center}
+  .peldano .icono svg{width:34px;height:34px}
+  .peldano .txt{background:var(--papel);border:1.5px solid var(--terra);border-radius:5px;padding:16px 18px;flex:1}
+  .peldano .txt h3{font-family:var(--sans);font-weight:700;font-size:21px;line-height:1.2;margin-bottom:4px}
+  .peldano .txt p{font-size:16px;margin:0;color:var(--suave)}
+  .peldano .txt .rol{font-size:13px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;margin-top:10px;display:block}
+  .p1 .icono{background:var(--oliva-claro);color:var(--oliva)} .p1 .rol{color:var(--oliva)}
+  .p2{margin-left:18px} .p2 .icono{background:#5EC6D4;color:#0B0B0B} .p2 .rol{color:#0B0B0B}
+  .p3{margin-left:36px} .p3 .icono{background:var(--terra);color:#fff} .p3 .rol{color:var(--terra)}
+  .flecha{margin:0 0 14px 40px;color:var(--suave);font-size:14px;font-style:normal;font-family:var(--sans)}
+  .p2+.flecha{margin-left:58px}
+  .sello{background:var(--tinta);color:var(--crema);border-radius:5px;padding:22px;margin-top:22px;text-align:center}
+  .sello b{font-family:var(--sans);font-weight:700;font-size:28px;display:block;margin-bottom:6px}
+  .sello span{font-size:16px;opacity:.85}
+  /* arranque */
+  .pasos{counter-reset:p;margin-top:18px}
+  .paso{display:flex;gap:16px;margin-bottom:20px}
+  .paso::before{counter-increment:p;content:counter(p);flex:0 0 40px;height:40px;border-radius:50%;background:var(--terra);color:#fff;font-family:var(--sans);font-size:20px;display:flex;align-items:center;justify-content:center}
+  .paso p{margin:0;padding-top:6px}
+  /* competencia */
+  .ficha{background:var(--papel);border:1.5px solid var(--terra);border-radius:5px;overflow:hidden;margin:18px 0}
+  .ficha .titulo-ficha{padding:18px 20px;border-bottom:1px solid var(--linea);display:flex;justify-content:space-between;align-items:center;gap:10px}
+  .ficha .titulo-ficha b{font-family:var(--sans);font-weight:700;font-size:23px}
+  .pausa{background:#0B0B0B;color:var(--terra);font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;padding:5px 10px;border-radius:5px;white-space:nowrap}
+  .ficha dl{padding:6px 20px 12px}
+  .ficha dt{font-size:13px;font-weight:700;letter-spacing:.05em;text-transform:uppercase;color:var(--suave);margin-top:12px}
+  .ficha dd{font-size:16px;line-height:1.5}
+  table.cara{width:100%;border-collapse:collapse;font-size:15px;margin:10px 0 20px}
+  table.cara th,table.cara td{padding:11px 8px;text-align:left;vertical-align:top;border-bottom:1px solid var(--linea)}
+  table.cara th{font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--suave);font-weight:700}
+  table.cara td:first-child{color:var(--suave);font-size:14px;width:28%;min-width:40%}
+  table.cara td:last-child{font-weight:600}
+  .hueco{margin:26px 0 6px}
+  .hueco .barra{position:relative;height:46px;border-radius:5px;background:linear-gradient(90deg,#0B0B0B 0 28%,var(--terra) 28% 70%,#cfe9ee 70% 100%)}
+  .hueco .cortes{position:relative;height:22px;margin-top:6px}
+  .hueco .cortes span{position:absolute;transform:translateX(-50%);font-size:13px;font-weight:700;color:var(--tinta)}
+  .hueco .eti{display:flex;justify-content:space-between;font-size:13px;color:var(--suave);margin-top:8px;line-height:1.3}
+  .hueco .eti div{width:30%}
+  .hueco .eti div:nth-child(2){text-align:center;width:40%;color:var(--terra);font-weight:700}
+  .hueco .eti div:last-child{text-align:right}
+  /* final */
+  .abiertas .tarjeta{display:flex;gap:14px;align-items:flex-start;padding:18px}
+  .abiertas .tarjeta p{margin:0;font-size:16px}
+  .abiertas .tarjeta b{font-family:var(--sans);font-weight:700;font-size:19px;display:block;margin-bottom:2px}
+  .abiertas .ic{flex:0 0 38px;height:38px;border-radius:5px;background:var(--crema);border:1.5px solid var(--terra);display:flex;align-items:center;justify-content:center;font-size:19px}
+  .mundo{display:flex;gap:8px;flex-wrap:wrap;margin:8px 0 4px}
+  .mundo span{font-size:14px;padding:6px 12px;border-radius:5px;border:1px dashed var(--suave);color:var(--suave)}
+  .cierre{text-align:center;padding-top:20px}
+  .cierre h2{font-size:44px;margin-top:10px}
+  .firma{font-family:var(--sans);font-style:normal;font-size:22px;color:var(--terra);margin-top:18px}
+  /* aparecer */
+  .rev{opacity:0;transform:translateY(22px);transition:opacity .8s ease,transform .8s ease}
+  .rev.ve{opacity:1;transform:none}
+  @media (prefers-reduced-motion:reduce){.rev{opacity:1;transform:none;transition:none}.bajar span{animation:none}}
+
+body{overflow-x:hidden;overflow-wrap:anywhere}
+*{min-width:0}
+.wrap{width:100%;padding-inline:clamp(16px,5vw,24px)}
+section{padding:64px 0;min-height:0}
+section.portada{display:block;padding-top:0}
+.banda,.topbar{background:#0B0B0B;display:flex;align-items:center;justify-content:center;border-bottom:4px solid #5EC6D4;color:#E8D44D}
+.banda{padding:14px}
+.banda img{height:92px;max-width:100%;object-fit:contain}
+.topbar{position:fixed;inset:0 0 auto;height:48px;border-bottom-width:3px;z-index:1000;gap:10px;font-size:15px;letter-spacing:.07em;font-weight:800;transform:translateY(-110%);transition:transform .23s ease}
+.topbar.on{transform:none}
+.topbar img{height:30px}
+.topbar b{color:#5EC6D4}
+.portada .wrap{padding-top:42px}
+.portada .de,.num,.firma{color:#0B6FD0;font-weight:700}
+.portada .de{font-size:13px;margin-bottom:16px}
+h1{font-size:clamp(34px,10vw,52px);font-weight:800;letter-spacing:-.04em}
+h2,.cierre h2{font-size:clamp(26px,7vw,34px);border-bottom:2px solid #5EC6D4;padding-bottom:12px;letter-spacing:-.025em;text-wrap:balance}
+.portada .sub,.cita{font-size:21px;font-weight:500}
+em{font-weight:600}
+.cita span[style]{color:#0B0B0B!important;background:#5EC6D4}
+ul.lista li::before,.paso::before,.p3 .icono,.p3 .txt,table.cara th{background:#0B0B0B;color:white;font-weight:700}
+.p3 .txt p{color:white}
+.p3 .rol,.pausa,.sello b{color:#E8D44D}
+.sello{border-bottom:4px solid #5EC6D4}
+.ficha{background:#F2FAFB;border:1px solid #cfe9ee;border-left:4px solid #5EC6D4}
+.ficha .titulo-ficha{flex-wrap:wrap}
+table.cara{table-layout:fixed;background:white}
+.hueco .eti div:nth-child(2){color:#0B0B0B}
+.mundo span{background:#5EC6D4;border:0;font-weight:600}
+@media(max-width:420px){
+.peldano{gap:8px;margin-left:0}
+.peldano .icono{flex-basis:40px;height:40px}
+.peldano .icono svg{width:25px;height:25px}
+.peldano .txt,.tarjeta,.abiertas .tarjeta{padding:14px}
+.versus div{padding:14px 6px}
+.versus b{font-size:17px}
+table.cara td,table.cara th{padding:10px 4px;font-size:12px;letter-spacing:0}
+}
+@media(max-width:380px){body{font-size:16px}}
+@media(prefers-reduced-motion:reduce){.topbar{transition:none}html{scroll-behavior:auto}}
+
+section{display:block;padding:0 0 56px}
+.cab{display:flex;align-items:center;gap:12px;background:#0B0B0B;border-bottom:3px solid #E8D44D;padding:12px clamp(16px,5vw,24px);margin-bottom:38px}
+.cab b{background:#5EC6D4;color:#0B0B0B;font-weight:800;font-size:13px;border-radius:5px;padding:3px 9px}
+.cab span,.vn{color:#5EC6D4;font-weight:700;font-size:13px;text-transform:uppercase;letter-spacing:.16em}
+section.negra,.cierre{background:#0B0B0B;color:white;border-bottom:4px solid #5EC6D4}
+.negra h2,.cierre h2{color:#5EC6D4;border-bottom-color:#E8D44D}
+.vpaso{display:flex;gap:14px;background:#161616;padding:18px 14px;margin-top:16px;border-radius:5px}
+.vpaso,.tarjeta.nota-viaje{border-left:4px solid #E8D44D}
+.vic{flex:0 0 46px;height:46px;background:#5EC6D4;color:#0B0B0B;display:grid;place-items:center;border-radius:5px}
+.vic svg{width:28px;height:28px}
+.vn{font-size:11px;color:#E8D44D}
+.vpaso h3{color:#5EC6D4;font-size:20px;line-height:1.2;margin:4px 0 8px}
+.vpaso p{font-size:15px;color:white;margin:0}
+.vpaso p.amar{color:#E8D44D;font-weight:600;margin-top:8px}
+.abiertas .ic svg{width:20px;height:20px;color:#5EC6D4}
+.cierre{padding:1px 18px 30px;margin-top:36px;border-radius:5px}
+.cierre .firma{color:#E8D44D}
+.cierre .lead,.negra .wrap>p{color:white}
+.pie{background:#0B0B0B;border-top:4px solid #5EC6D4;text-align:center;padding:32px 20px;color:white;font-size:13px}
+.pie img{display:block;height:54px;width:auto;margin:auto}
+.pie hr{width:60px;height:3px;background:#E8D44D;border:0;margin:18px auto}
+.pie b{color:#5EC6D4}
+
+</style>
+</head>
+<body><div class="topbar" id="topbar"><img src="../assets/seeds4leads_logo_symbol.png" alt="Seeds4Leads"><span>SEEDS<b>4</b>LEADS</span></div>
+
+<!-- 1 PORTADA -->
+<section class="portada"><div class="banda"><img src="../assets/seeds4leads_logo_full.png" alt="Seeds4Leads · Plant today, benefit tomorrow"></div>
+  <div class="wrap">
+    <p class="de rev">Una idea · de Xavi para Marta</p>
+    <h1 class="rev">La Sobretaula</h1>
+    <svg class="rev" viewBox="0 0 340 170" aria-hidden="true">
+      <!-- mesa larga con sobremesa: tazas, copas, gente alrededor -->
+      <g fill="none" stroke="#0B0B0B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <line x1="20" y1="118" x2="320" y2="118"/>
+        <line x1="40" y1="118" x2="34" y2="160"/>
+        <line x1="300" y1="118" x2="306" y2="160"/>
+      </g>
+      <!-- personas (cabezas + hombros) -->
+      <g fill="#5EC6D4">
+        <circle cx="60" cy="62" r="13"/><path d="M38 108c0-18 10-28 22-28s22 10 22 28z"/>
+      </g>
+      <g fill="#0B0B0B">
+        <circle cx="128" cy="58" r="13"/><path d="M106 108c0-18 10-28 22-28s22 10 22 28z"/>
+      </g>
+      <g fill="#E8D44D">
+        <circle cx="210" cy="60" r="13"/><path d="M188 108c0-18 10-28 22-28s22 10 22 28z"/>
+      </g>
+      <g fill="#0B0B0B">
+        <circle cx="280" cy="62" r="13"/><path d="M258 108c0-18 10-28 22-28s22 10 22 28z"/>
+      </g>
+      <!-- cosas sobre la mesa -->
+      <g fill="none" stroke="#0B0B0B" stroke-width="1.8" stroke-linecap="round">
+        <path d="M88 116v-10h12v10"/><path d="M100 109c4 0 4 5 0 5"/>
+        <path d="M160 116v-4m-6-16c0 8 12 8 12 0z" />
+        <path d="M244 116v-10h12v10"/><path d="M256 109c4 0 4 5 0 5"/>
+        <path d="M176 116c0-6 22-6 22 0"/>
+      </g>
+      <!-- bocadillos de conversación -->
+      <g fill="#ffffff" stroke="#5EC6D4" stroke-width="1.6">
+        <path d="M84 26h40a8 8 0 0 1 8 8v8a8 8 0 0 1-8 8h-26l-8 7v-7h-6a8 8 0 0 1-8-8v-8a8 8 0 0 1 8-8z"/>
+        <path d="M222 18h44a8 8 0 0 1 8 8v8a8 8 0 0 1-8 8h-8v7l-8-7h-28a8 8 0 0 1-8-8v-8a8 8 0 0 1 8-8z"/>
+      </g>
+      <g fill="#5EC6D4"><circle cx="96" cy="38" r="2"/><circle cx="104" cy="38" r="2"/><circle cx="112" cy="38" r="2"/>
+      <circle cx="236" cy="30" r="2"/><circle cx="244" cy="30" r="2"/><circle cx="252" cy="30" r="2"/></g>
+    </svg>
+    <p class="sub rev">Ese rato en que la comida ya se ha acabado… y nadie quiere irse.</p>
+    <p class="suave rev" style="margin-top:18px;font-size:16px"><em>Sobretaula</em> es «sobremesa» en catalán. El nombre no habla del evento: habla de la conversación que se alarga porque se está a gusto.</p>
+    <div class="bajar rev"><span>↓</span> Baja despacio</div>
+  </div>
+</section>
+
+<!-- 2 LO QUE VI -->
+<section>
+  <div class="cab"><b>01</b><span>Lo que vi</span></div>
+  <div class="wrap">
+    <h2 class="rev">Hay mucha gente buena… pero dispersa</h2>
+    <p class="lead rev">Personas de <strong>30 a 45 años</strong> con cierto nivel (cultural y económico), que saben estar, son conscientes de qué va la vida, están en paz consigo mismas y quieren seguir creciendo.</p>
+    <p class="rev">Existen. Pero en su día a día <strong>no se encuentran</strong>. Lo que dicen en voz alta es «me apetece conocer gente». Lo que sienten de verdad es esto:</p>
+    <p class="cita rev">«Estoy rodeado de gente con la que no puedo hablar de lo que me importa.»</p>
+    <p class="suave rev">Eso es lo que me vino. No falta gente: falta un sitio donde esa gente se junte.</p>
+  </div>
+</section>
+
+<!-- 3 LA IDEA -->
+<section>
+  <div class="cab"><b>02</b><span>La idea</span></div>
+  <div class="wrap">
+    <h2 class="rev">Un círculo social para tu momento vital</h2>
+    <p class="rev">Todo lo que hay se organiza <strong>por edades</strong> (+40, 35-48…). Pero dos personas de 38 años pueden necesitar cosas opuestas. Aquí se junta a la gente por <strong>el momento que está viviendo</strong>.</p>
+    <div class="versus rev">
+      <div class="viejo">Lo que hay<b>Por edad</b><small>y muchas veces pensado para ligar</small></div>
+      <div class="nuevo">La Sobretaula<b>Por momento vital</b><small>círculo de verdad y, si llega, pareja alineada contigo</small></div>
+    </div>
+    <p class="cita rev">Círculo social de verdad… donde también puede aparecer tu compañero de viaje.</p>
+    <p class="rev">Y la sensación que tiene que dejar es una sola:</p>
+    <p class="cita rev">«Encontrar gente que haga que sientas que estás en tu sitio.»</p>
+    <p class="suave rev">Primero la gente; luego la pertenencia. El vínculo es el camino y sentirte en tu sitio es lo que te llevas.</p>
+  </div>
+</section>
+
+<section class="negra">
+  <div class="cab"><b>03</b><span>El viaje</span></div>
+  <div class="wrap">
+    <h2 class="rev">Primero tú, después el encuentro</h2>
+    <p class="rev">Para encontrar a alguien alineado contigo, antes toca alinearte contigo. Son tres pasos:</p>
+    <div class="vpaso rev"><div class="vic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21 3.5 12A5.6 5.6 0 0 1 12 4.8 5.6 5.6 0 0 1 20.5 12Z"/></svg></div>
+      <div><span class="vn">Paso 1</span><h3>Conectar contigo</h3><p>Cuidarte, rejuvenecer, tener claro qué quieres.</p><p class="amar">Estando mejor tú, pasa todo lo demás.</p></div>
+    </div>
+    <div class="vpaso rev"><div class="vic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m17 7-3 7-7 3 3-7Z"/></svg></div>
+      <div><span class="vn">Paso 2</span><h3>Saber qué buscas</h3><p>Las dinámicas para conocerte: qué necesitas y qué quieres en alguien a tu lado.</p></div>
+    </div>
+    <div class="vpaso rev"><div class="vic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="8" cy="12" r="6"/><circle cx="16" cy="12" r="6"/></svg></div>
+      <div><span class="vn">Paso 3</span><h3>Que la conexión ocurra</h3><p>Dinámicas pensadas para que la conexión pase. Con lo que has trabajado en los pasos 1 y 2, y viendo cómo encajan los perfiles, la IA nos ayuda a ver quién es afín a ti, y te acercamos de forma discreta.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- 4 PARA QUIEN -->
+<section>
+  <div class="cab"><b>04</b><span>Para quién</span></div>
+  <div class="wrap">
+    <h2 class="rev">Para quién sí, y para quién no</h2>
+    <div class="tarjeta rev">
+      <span class="chip o">Sí</span>
+      <ul class="lista si">
+        <li>Gente inteligente y consciente, sin más etiquetas</li>
+        <li>Busca un vínculo sano, no rellenar huecos</li>
+        <li>Quiere evolucionar como persona</li>
+        <li>Está abierta a conocer gente nueva</li>
+      </ul>
+    </div>
+    <div class="tarjeta rev">
+      <span class="chip t">Líneas rojas</span>
+      <ul class="lista no">
+        <li>Nada sectario, nunca</li>
+        <li>Nada del «mundo de los retiros» de siempre</li>
+        <li>Nada que huela a embudo de ventas</li>
+      </ul>
+    </div>
+    <p class="suave rev" style="margin-top:14px">El filtro va escrito y a la vista: <em>«Si sientes que esto no es para ti, probablemente no lo es. Y está bien.»</em> En una mesa, una sola persona que no encaja la estropea entera.</p>
+  </div>
+</section>
+
+<!-- 5 ESCALERA -->
+<section>
+  <div class="cab"><b>05</b><span>Cómo funciona</span></div>
+  <div class="wrap">
+    <h2 class="rev">Una escalera de tres peldaños</h2>
+    <p class="rev">Cada paso se ofrece <strong>solo a quien ya ha vivido el anterior</strong>. Así nadie tiene que convencer a nadie.</p>
+    <div class="escalera">
+      <div class="peldano p1 rev">
+        <div class="icono"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M8 3h8l-1 7a3 3 0 0 1-6 0z"/><path d="M12 13v7M8 21h8"/></svg></div>
+        <div class="txt"><h3>1 · El encuentro</h3><p>Un ritual con nombre propio, que se repite y se reconoce. Precio de entrada que solo cubre costes (por cerrar). <strong>Aquí no se vende nada.</strong></p><span class="rol">Para darnos a conocer: solo cubre costes</span></div>
+      </div>
+      <p class="flecha rev">↓ a quien le encantó…</p>
+      <div class="peldano p2 rev">
+        <div class="icono"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></div>
+        <div class="txt"><h3>2 · El día premium</h3><p>Un día entero cuidado al detalle, con caras que ya conoces y confianza hecha.</p><span class="rol">Aquí está el negocio</span></div>
+      </div>
+      <p class="flecha rev">↓ y al acabar ese día…</p>
+      <div class="peldano p3 rev">
+        <div class="icono"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 20h18"/><path d="M5 20V10l7-6 7 6v10"/><path d="M10 20v-5h4v5"/></svg></div>
+        <div class="txt"><h3>3 · El retiro</h3><p>Superpremium. Solo <strong>cuatro al año</strong>, con plazas contadas.</p><span class="rol">Aquí está el negocio</span></div>
+      </div>
+    </div>
+    <div class="sello rev"><b>Nunca en frío</b><span>Cada peldaño se vende desde la confianza del anterior. Primero demuestras lo que vales; luego limitas el acceso.</span></div>
+  </div>
+</section>
+
+<!-- 6 EL RETIRO -->
+<section>
+  <div class="cab"><b>06</b><span>El retiro</span></div>
+  <div class="wrap">
+    <h2 class="rev">«Retiro», pero no el que te imaginas</h2>
+    <div class="tarjeta rev">
+      <span class="chip t">No es</span>
+      <ul class="lista no">
+        <li>Un retiro hippie de los de ahora</li>
+        <li>Yoga al amanecer y yoga al atardecer</li>
+        <li>Vivir como en una comuna</li>
+        <li>«No puedes ir al baño porque estamos en…»</li>
+      </ul>
+    </div>
+    <div class="tarjeta rev">
+      <span class="chip o">Sí es</span>
+      <ul class="lista si">
+        <li>Premium de verdad: buen sitio, buena mesa, buen vino</li>
+        <li>Con conexión profunda y espiritual, pero sin que sea el envoltorio</li>
+        <li>Sin fricciones: tú solo vienes, todo lo demás está resuelto</li>
+      </ul>
+    </div>
+    <div class="tarjeta rev nota-viaje"><span class="chip o">Donde el viaje se vive a fondo</span>
+      <p>El retiro es el sitio donde ese viaje se vive más a fondo: <strong>cuidado del cuerpo y rejuvenecimiento</strong>, dinámicas de conexión y gente afín a ti.</p>
+    </div>
+    <p class="cita rev">Lo que pagas no es lo que se hace dentro. Es <span style="color:var(--terra)">quién más está</span>.</p>
+    <p class="suave rev">Hay mucha gente de 35-45 con dinero que quiere profundidad sin comuna y con un baño decente. Hoy nadie les da eso.</p>
+  </div>
+</section>
+
+<!-- 7 ARRANQUE -->
+<section>
+  <div class="cab"><b>07</b><span>Cómo empieza</span></div>
+  <div class="wrap">
+    <h2 class="rev">Arrancar sin jugarse nada</h2>
+    <div class="pasos">
+      <div class="paso rev"><p><strong>Primera edición privada.</strong> Por invitación, a gente de nuestra red. Grupo pequeño y sin anunciarlo.</p></div>
+      <div class="paso rev"><p><strong>Un sitio que nos ceda el espacio</strong>: una masía, una bodega o una casa con alma. Sin alquiler y sin riesgo.</p></div>
+      <div class="paso rev"><p><strong>Las primeras plazas, a cambio de testimonio</strong>, no de descuento.</p></div>
+      <div class="paso rev"><p><strong>Esos testimonios venden la segunda.</strong> Después ya se abre al público.</p></div>
+    </div>
+    <p class="suave rev">Poca producción y una cara real que cuenta por qué lo monta. Aquí la estética demasiado pulida aleja.</p>
+  </div>
+</section>
+
+<!-- 8 COMPETENCIA -->
+<section>
+  <div class="cab"><b>08</b><span>Lo que ya existe</span></div>
+  <div class="wrap">
+    <h2 class="rev">El referente: Cites Ràpides</h2>
+    <p class="rev">En Cataluña hay un proyecto que demostró que esto engancha. Conviene conocerlo bien.</p>
+    <div class="ficha rev">
+      <div class="titulo-ficha"><b>Cites Ràpides</b><span class="pausa">En pausa</span></div>
+      <dl>
+        <dt>Qué hacen</dt><dd>Vermuts y afterworks en catalán, <strong>por franjas de edad</strong> (30, 40, 50), con la idea de amistad y pareja.</dd>
+        <dt>Dónde</dt><dd>Maresme, Penedès, Garraf y Tarragona, en masías, bodegas y hoteles con encanto.</dd>
+        <dt>Cuánto crecieron</dt><dd>De cero a <strong>más de 40 mil seguidores</strong> en poco más de un año, más de 62 eventos con lista de espera, un equipo de 8 personas y salieron en TV3.</dd>
+        <dt>Precios</dt><dd>Speed dating de 23-35 € y vermut de 35-45 €. <strong>No tenían nada por encima</strong>: ni día premium ni retiro.</dd>
+        <dt>Lo que hicieron muy bien</dt><dd>No montaron «un afterwork»: montaron <strong>«el Vermut del Cites»</strong>, un ritual con nombre y hora propios que se siente «de aquí».</dd>
+        <dt>Cómo están hoy</dt><dd>Su web dice <em>«Fem una pausa — Cites Ràpides descansa una temporada»</em>, sin fecha de vuelta. No se ve ningún evento en 2026.</dd>
+      </dl>
+    </div>
+    <table class="cara rev">
+      <tr><th></th><th>Cites Ràpides</th><th>La Sobretaula</th></tr>
+      <tr><td>Cómo agrupa</td><td>Por edad</td><td>Por momento vital</td></tr>
+      <tr><td>Para qué</td><td>Citas</td><td>Círculo de verdad y, si llega, pareja alineada</td></tr>
+      <tr><td>Arriba del todo</td><td>Vermut (35-45 €)</td><td>Retiro superpremium, 4 al año</td></tr>
+    </table>
+    <p class="rev"><strong>Lo que nos dice:</strong> la demanda existe, el formato funciona y ahora mismo el sitio está libre.</p>
+    <div class="hueco rev">
+      <p style="margin-bottom:10px;font-size:16px"><strong>Y un hueco de precio</strong> en los retiros cerca de Barcelona:</p>
+      <div class="barra"></div>
+      <div class="cortes"><span style="left:28%">320 €</span><span style="left:70%">800 €</span></div>
+      <div class="eti"><div>Por debajo: mindfulness sencillo</div><div>En medio, con producción cuidada: nadie</div><div>Por encima: premium fuera de España</div></div>
+      <p class="suave" style="font-size:14px;margin-top:12px">Justo en esa franja cae nuestro retiro.</p>
+    </div>
+  </div>
+</section>
+
+<!-- 8b LAS CIFRAS -->
+<section>
+  <div class="cab"><b>09</b><span>En cifras</span></div>
+  <div class="wrap">
+    <h2 class="rev">Lo que les propuse, con números</h2>
+    <p class="rev">En abril de 2026 le presenté a Cites Ràpides esta misma escalera, para montarla encima de lo que ya tenían. No llegó a cerrarse, pero los números sirven para ver en qué nos movemos.</p>
+
+    <div class="tarjeta rev">
+      <span class="chip o">La escalera que les propuse</span>
+      <table class="cara" style="margin-top:4px">
+        <tr><td>Speed dating</td><td>23-35 €</td></tr>
+        <tr><td>Vermut</td><td>35-45 €</td></tr>
+        <tr><td>Día premium</td><td>150-250 €</td></tr>
+        <tr><td>Retiro de fin de semana</td><td>450-700 €</td></tr>
+      </table>
+    </div>
+
+    <div class="tarjeta rev">
+      <span class="chip t">Los dos pilotos</span>
+      <table class="cara" style="margin-top:4px">
+        <tr><td>Día premium</td><td>1 día · 20-24 personas · 150-200 €</td></tr>
+        <tr><td>Retiro</td><td>Fin de semana · 15-20 personas · 450-550 €</td></tr>
+      </table>
+      <p style="font-size:15px" class="suave">Calendario: 2 semanas para el concepto, 1 mes para elegir espacio, 1 mes de preventa y el piloto al tercer mes.</p>
+    </div>
+
+    <div class="ficha rev">
+      <div class="titulo-ficha"><b>Facturación al año</b></div>
+      <dl>
+        <dt>Lo que tenían</dt><dd><strong>~75-80 mil €</strong> (62 eventos × 40 personas × 30 €), con un margen de ~30 %.</dd>
+        <dt>Con la escalera</dt><dd><strong>~160-190 mil €</strong>, más del doble (la cifra redonda de la propuesta; sumando partidas sale entre 138 y 195 mil €).</dd>
+        <dt>De dónde salía</dt><dd>Speed dating igual (75-80 mil €) + 4-6 días premium (18-26 mil €) + 3-6 retiros en aquella propuesta (25-59 mil €) + contenido y comunidad (20-30 mil €).</dd>
+        <dt>Margen de los retiros</dt><dd><strong>50-65 %</strong>, frente al ~30 % de los eventos.</dd>
+      </dl>
+    </div>
+
+    <p class="rev"><strong>Lo que yo ponía:</strong> acceso a 4 comunidades de retiros con <strong>2.000-2.500 personas</strong> ya predispuestas. Sin sueldo, a cambio de una parte de los beneficios de los retiros.</p>
+
+    <div class="sello rev"><b>Para hacernos una idea</b><span>Un retiro de 15-20 personas a 450-700 € son <strong>6.750-14.000 €</strong>. Cuatro al año: <strong>27.000-56.000 €</strong>, solo el último peldaño. Cálculo orientativo, sin costes.</span></div>
+  </div>
+</section>
+
+<!-- 9 LO QUE FALTA -->
+<section>
+  <div class="cab"><b>10</b><span>Lo que falta</span></div>
+  <div class="wrap abiertas">
+    <h2 class="rev">Lo que queda por construir</h2>
+    <p class="rev">El modelo está pensado. Lo que falta es justo lo más bonito de hacer:</p>
+    <div class="tarjeta rev"><div class="ic"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="#5EC6D4" stroke-width="1.8" stroke-linecap="round"><path d="M8 3h8l-1 7a3 3 0 0 1-6 0z"/><path d="M12 13v7M8 21h8"/></svg></div><div><b>El ritual de entrada</b><p>Cómo es y cómo se llama nuestro «vermut». La pieza que hace que todo arranque.</p></div></div>
+    <div class="tarjeta rev"><div class="ic"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="#5EC6D4" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12V4h8l10 10-8 8z"/><circle cx="7.5" cy="8.5" r="1.5"/></svg></div><div><b>Los precios</b><p>El del encuentro (a coste), el del día premium y el del retiro.</p></div></div>
+    <div class="tarjeta rev"><div class="ic"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="#5EC6D4" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 4-7 8-7s8 3 8 7"/></svg></div><div><b>Quién da la cara</b><p>La persona o personas que lo cuentan y lo hacen cercano.</p></div></div>
+    <div class="tarjeta rev"><div class="ic"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="#5EC6D4" stroke-width="1.8" stroke-linecap="round"><path d="M12 21s-7-6-7-12a7 7 0 0 1 14 0c0 6-7 12-7 12z"/><circle cx="12" cy="9" r="2.5"/></svg></div><div><b>Dónde empezar</b><p>Ahora mismo en espera: el modelo se lleva allí donde haya demanda.</p>
+      <div class="mundo"><span>Barcelona</span><span>Valencia</span><span>Bali</span><span>…</span></div></div></div>
+    <div class="tarjeta rev"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="7" r="3"/><path d="M2 20a7 7 0 0 1 14 0M16 4a3 3 0 0 1 0 6M18 14q4 1 4 6"/></svg></div><div><b>Qué dinámicas concretas y quién las guía</b><p>Los juegos y ejercicios de cada paso del viaje, y la persona que los conduce.</p></div></div>
+    <div class="tarjeta rev"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 17C1 5 14 7 21 3c0 12-6 19-17 14ZM3 21l12-11"/></svg></div><div><b>Cómo encaja el rejuvenecimiento (tu mirada)</b><p>Dónde entra el cuidado de uno mismo dentro de las dinámicas y del retiro.</p></div></div>
+    <div class="cierre rev">
+      <p class="lead" style="margin-top:40px">Me encantaría tu mirada sobre todo esto.<br>Qué ves, qué cambiarías, qué te mueve.</p>
+      <h2>¿Lo construimos?</h2>
+      <p class="firma">— Xavi</p>
+    </div>
+  </div>
+</section>
+
+<footer class="pie">
+  <img src="../assets/seeds4leads_logo_symbol.png" alt="Seeds4Leads">
+  <hr>
+  <b>Propuesta preparada por Seeds4Leads</b> · PowerUp Consulting LLC, que opera como Seeds4Leads (DBA)
+</footer>
+<script>
+  (function(){
+    var els=document.querySelectorAll('.rev');
+    if(!('IntersectionObserver' in window)){els.forEach(function(e){e.classList.add('ve')});return;}
+    var io=new IntersectionObserver(function(entries){
+      entries.forEach(function(en){if(en.isIntersecting){en.target.classList.add('ve');io.unobserve(en.target);}});
+    },{threshold:.12,rootMargin:'0px 0px -6% 0px'});
+    els.forEach(function(e){io.observe(e)});
+  })();
+  (function(){
+    const portada=document.querySelector('.portada'), bar=document.getElementById('topbar');
+    function syncBar(){bar.classList.toggle('on',window.scrollY>portada.offsetHeight*0.55)}
+    window.addEventListener('scroll',syncBar,{passive:true});
+    window.addEventListener('resize',syncBar);
+    window.addEventListener('load',syncBar);
+    syncBar();
+  })();
+</script>
+</body>
+</html>
